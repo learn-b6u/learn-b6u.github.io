@@ -3,6 +3,6 @@
       "target": {
         "namespace": "android_app",
         "package_name": "io.github.learn_b6u.twa",
-        "sha256_cert_fingerprints": ["0C:35:86:A7:11:B7:8B:CF:E1:74:76:C2:F7:46:1C:7C:20:73:C4:E0:38:D1:60:28:24:B7:FA:01:17:00:2F:A6"]
+        "sha256_cert_fingerprints": ["C3:F1:59:80:F8:4F:32:6F:19:7C:D9:92:E9:75:D0:88:49:28:7A:09:30:99:B0:91:8A:38:2B:4B:BA:ED:F3:DD"]
       }
     }]
